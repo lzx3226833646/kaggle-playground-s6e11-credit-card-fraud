@@ -21,7 +21,7 @@
 
 ## 复现
 
-**Kaggle** · 导入 Notebook、关联本场比赛数据，然后运行全部单元格。LightGBM 使用 CPU，XGBoost 和 MLP 在检测到可用 CUDA 时使用 GPU。Notebook 在完整五折后导出 `submission_final.csv` 和 `submission_best_single.csv`，并检查列名、ID 顺序和预测值。输出路径由首个代码单元格打印。
+**Kaggle** · 打开[本场比赛的公开 Notebook](https://www.kaggle.com/code/pppppss/notebook8a3d8497ae)，复制到自己的 Notebook 后运行全部单元格。LightGBM 使用 CPU，XGBoost 和 MLP 在检测到可用 CUDA 时使用 GPU。Notebook 在完整五折后导出 `submission_final.csv` 和 `submission_best_single.csv`，并检查列名、ID 顺序和预测值。输出路径由首个代码单元格打印。
 
 **本地** · 自行从 Kaggle 获取官方 ZIP，设置 `S6E11_DATA` 指向 ZIP 或解压目录，再用 VS Code 或 Jupyter 打开并运行 Notebook。将 ZIP 放在用户的 `Downloads` 目录也可自动识别。
 
