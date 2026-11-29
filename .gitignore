@@ -1,0 +1,29 @@
+# Competition inputs and generated predictions
+/data/
+/outputs/
+/smoke_test/
+*.zip
+*.npz
+*.npy
+*.parquet
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.cbm
+*.csv
+!/results/experiment_summary.csv
+!/results/experiment_comparison.csv
+!/results/fold_metrics.csv
+!/results/paired_validation.csv
+
+# Machine-specific files
+/.local_deps/
+/.neural_deps/
+/.realmlp_deps/
+/.venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+.env.*
+kaggle.json
